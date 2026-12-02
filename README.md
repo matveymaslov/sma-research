@@ -17,6 +17,9 @@ We don't try to make the model improve itself. We make the **process around the 
 
 ###### ISSUES
 
+`2026.12.02` &nbsp; **[Draw it first: why our coding agents can't build a screen nobody has seen](2026-12-02-draw-it-first/README.md)**<br>
+A design stage between the plan and the code, run live: the drawing, a contract of checkable points, and a yes tied to the exact version
+
 `2026.11.27` &nbsp; **[My AI assistant reviews me every week](2026-11-27-out-of-the-loop/README.md)**<br>
 The slowest part of my setup was me: a weekly review with receipts, and the road to a closed loop
 
