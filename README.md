@@ -17,6 +17,9 @@ We don't try to make the model improve itself. We make the **process around the 
 
 ###### ISSUES
 
+`2026.12.23` &nbsp; **[Can your agent forget? Ours said "erased completely"](2026-12-23-can-your-agent-forget/README.md)**<br>
+Twenty kinds of places that could still hold the words, a canary test to find yours, and an erase that answers in three words, not one
+
 `2026.12.02` &nbsp; **[Draw it first: why our coding agents can't build a screen nobody has seen](2026-12-02-draw-it-first/README.md)**<br>
 A design stage between the plan and the code, run live: the drawing, a contract of checkable points, and a yes tied to the exact version
 
