@@ -17,6 +17,9 @@ We don't try to make the model improve itself. We make the **process around the 
 
 ###### ISSUES
 
+`2026.12.30` &nbsp; **[What we read while building an agent that has to work alone](2026-12-30-reading-list/README.md)**<br>
+74 publications to hand to your own agent: what each one says, what it changed for us, and which ideas failed in our own trials
+
 `2026.12.23` &nbsp; **[Can your agent forget? Ours said "erased completely"](2026-12-23-can-your-agent-forget/README.md)**<br>
 Twenty kinds of places that could still hold the words, a canary test to find yours, and an erase that answers in three words, not one
 
